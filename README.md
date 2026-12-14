@@ -1,27 +1,40 @@
-# Eng. Nida Al-Shafi SOC Academy — 180-hour programme
+# Eng. Nida Al-Shafi SOC Academy · v2
 
-This site is customized around the uploaded **Sectoral CERT cybersecurity bootcamp: 180-hour practical course plan**.
+A professional, single-page training platform for the **Cybersecurity Bootcamp for Sectoral Incident Response Teams**: 200 contact hours across 8 domains, 59 modules and 413 syllabus topics, with hands-on SOC labs linked to every module where they fit.
 
-## Programme structure
-- 180 contact hours across 30 training days (6 weeks, 5 days/week)
-- 126 practical hours (70%)
-- 54 theory hours (30%)
-- 13 modules plus a sectoral CERT cyber-crisis capstone
-- Daily 6-hour rhythm: 75-minute brief/demo, 150-minute guided lab, 90-minute challenge lab, 45-minute debrief
-- Lab reports 25%, weekly practical tests 30%, capstone 35%, knowledge quizzes 10%
+| Domain | Hours | Modules |
+|---|---|---|
+| 01 Incident Handling | 30 | 8 |
+| 02 Network Security Fundamentals | 30 | 15 + Appendices A–C |
+| 03 Offensive Security | 32 | 15 |
+| 04 Defensive Security | 40 | 6 |
+| 05 Threat Intelligence | 18 | 6 |
+| 06 IoT and OT Security | 16 | 1 |
+| 07 AI Risk Management | 10 | 1 |
+| 08 Governance, Risk and Compliance (ISO/IEC 27001) | 24 | 4 |
 
-## Publish to your GitHub repository
-1. Download and extract this ZIP.
-2. Open the `site` folder.
-3. Upload `index.html`, `course-data.json`, and `README.md` to the root of `https://github.com/nedaaalshafi/soc-academy`.
-4. Commit the files.
-5. In GitHub, open Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+## What the platform does
+- **Docs-style layout**: fixed sidebar with every domain and module, progress per domain, breadcrumbs, numbered sections.
+- **Domain pages**: description, duration, a checklist of every syllabus topic, and a **Connected labs & lessons** panel for each module.
+- **Hands-on lab track**: the 11 labs from [SOC Foundations](https://yousefelshetry.github.io/SOC-Foundations/) (by Yousef Elshetry, CC BY-NC-SA 4.0), each showing which modules use it, plus the course range and practice platforms per domain. Links open the lab directly (`#lab0` to `#lab10`) or the companion lesson (`#l1-objectives` to `#l21-objectives`). The academy links to that course; it does not copy it.
+- **Progress & hours**: topic ticks, lab completion and hours attended per domain, saved in the learner's browser, with CSV export.
+- **Search**: press `/` to search every domain, module, topic, lab and platform.
+- Works on mobile, prints cleanly and works offline when opened from disk.
 
-The site URL should be:
-https://nedaaalshafi.github.io/soc-academy/
+## Editing the content
+All content lives in `course-data.json`. When the site is served from GitHub Pages it loads that file, so edits there go live on the next commit. A copy is embedded in `index.html` as a fallback for opening the file directly from disk; it can be refreshed from the JSON when you next rebuild.
 
-## Hour tracker
-The hour tracker saves in the learner's current browser only. It supports up to 6 hours/day and checks the overall targets of 126 practical + 54 theory = 180 hours. It can export a CSV for a personal record. It does not create user accounts, central attendance, or a central gradebook.
+Each module has:
+- `topics`: `{ "code": "2.4", "title": "..." }`
+- `labs`: SOC Foundations lab numbers (0–10)
+- `lessons`: SOC Foundations lesson numbers (1–21)
+
+Each domain has `platforms`: external practice sites `{ name, what, url }`.
+
+## Publish to GitHub Pages
+1. Upload `index.html`, `course-data.json` and `README.md` to the root of the repository (replacing the old files).
+2. Commit.
+3. Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
 ## Safety
-All offensive labs must be restricted to the authorised training range or explicitly approved platforms. Never scan or exploit production systems or public targets without written authorisation. OT/ICS activities must use simulation only.
+All offensive labs stay inside the authorised training range or explicitly approved platforms. Never scan or exploit production systems or public targets without written authorisation. OT/ICS activities use simulation only.

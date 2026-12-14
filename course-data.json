@@ -1,795 +1,2904 @@
 {
-  "title": "Eng. Nida Al-Shafi SOC Academy",
-  "subtitle": "Sectoral CERT Cybersecurity Bootcamp",
-  "totals": {
-    "hours": 180,
-    "days": 30,
-    "weeks": 6,
-    "theory": 54,
-    "practical": 126
+ "title": "Eng. Nida Al-Shafi SOC Academy",
+ "subtitle": "Cybersecurity Bootcamp for Sectoral Incident Response Teams",
+ "version": "2.0",
+ "labSource": {
+  "name": "SOC Foundations",
+  "url": "https://yousefelshetry.github.io/SOC-Foundations/",
+  "license": "CC BY-NC-SA 4.0",
+  "author": "Yousef Elshetry"
+ },
+ "sfLessons": [
+  {
+   "n": 1,
+   "title": "CIA triad",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l1-objectives"
   },
-  "dailyRhythm": [
-    [
-      "Brief & trainer demo",
-      "75 min",
-      "Theory"
-    ],
-    [
-      "Guided lab",
-      "150 min",
-      "Practical"
-    ],
-    [
-      "Challenge lab",
-      "90 min",
-      "Practical"
-    ],
-    [
-      "Debrief & lab report",
-      "45 min",
-      "Theory + practical"
-    ]
-  ],
-  "assessment": [
-    [
-      "Lab reports",
-      25,
-      "One-page report for each challenge lab, assessed with a rubric."
-    ],
-    [
-      "Weekly practical test",
-      30,
-      "Hands-on Friday assessment using a CTF or incident scenario; included in the 180 hours."
-    ],
-    [
-      "Capstone exercise",
-      35,
-      "Team CERT exercise assessed by the trainer / exercise control."
-    ],
-    [
-      "Knowledge quizzes",
+  {
+   "n": 2,
+   "title": "Networking",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l2-objectives"
+  },
+  {
+   "n": 3,
+   "title": "Protocols",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l3-objectives"
+  },
+  {
+   "n": 4,
+   "title": "Operating systems",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l4-objectives"
+  },
+  {
+   "n": 5,
+   "title": "Logging",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l5-objectives"
+  },
+  {
+   "n": 6,
+   "title": "What is a SIEM?",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l6-objectives"
+  },
+  {
+   "n": 7,
+   "title": "Data onboarding",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l7-objectives"
+  },
+  {
+   "n": 8,
+   "title": "Detection engineering",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l8-objectives"
+  },
+  {
+   "n": 9,
+   "title": "Alert triage",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l9-objectives"
+  },
+  {
+   "n": 10,
+   "title": "Incident response",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l10-objectives"
+  },
+  {
+   "n": 11,
+   "title": "Threat intelligence",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l11-objectives"
+  },
+  {
+   "n": 12,
+   "title": "Threat hunting",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l12-objectives"
+  },
+  {
+   "n": 13,
+   "title": "Phishing analysis",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l13-objectives"
+  },
+  {
+   "n": 14,
+   "title": "Malware fundamentals",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l14-objectives"
+  },
+  {
+   "n": 15,
+   "title": "Endpoint & EDR",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l15-objectives"
+  },
+  {
+   "n": 16,
+   "title": "Network analysis",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l16-objectives"
+  },
+  {
+   "n": 17,
+   "title": "Cloud monitoring",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l17-objectives"
+  },
+  {
+   "n": 18,
+   "title": "Vulnerability management",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l18-objectives"
+  },
+  {
+   "n": 19,
+   "title": "Automation & SOAR",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l19-objectives"
+  },
+  {
+   "n": 20,
+   "title": "Metrics & maturity",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l20-objectives"
+  },
+  {
+   "n": 21,
+   "title": "Career capstone",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#l21-objectives"
+  }
+ ],
+ "sfLabs": [
+  {
+   "n": 0,
+   "title": "Build your free lab",
+   "skills": "Hypervisor, Windows 11 evaluation VM and snapshots",
+   "time": "45 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab0"
+  },
+  {
+   "n": 1,
+   "title": "Read your first logs",
+   "skills": "Event IDs 4624/4625, logon types, PowerShell log queries",
+   "time": "20 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab1"
+  },
+  {
+   "n": 2,
+   "title": "Sysmon telemetry",
+   "skills": "Install Sysmon and read a process tree",
+   "time": "25 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab2"
+  },
+  {
+   "n": 3,
+   "title": "DNS & beacons",
+   "skills": "Generate and spot a fixed-interval beacon",
+   "time": "25 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab3"
+  },
+  {
+   "n": 4,
+   "title": "Write & test a detection",
+   "skills": "Sigma rule, run it with Chainsaw, convert with sigma-cli",
+   "time": "45 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab4"
+  },
+  {
+   "n": 5,
+   "title": "Browser SIEM",
+   "skills": "Eight query challenges in an in-browser SIEM sandbox",
+   "time": "40 min",
+   "where": "Browser",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab5"
+  },
+  {
+   "n": 6,
+   "title": "A real SIEM (Splunk)",
+   "skills": "Splunk Free, Sysmon onboarding, your rule as a search",
+   "time": "60 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab6"
+  },
+  {
+   "n": 7,
+   "title": "Attack simulation & coverage",
+   "skills": "Atomic Red Team test, detect, map in ATT&CK Navigator",
+   "time": "60 min",
+   "where": "VM",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab7"
+  },
+  {
+   "n": 8,
+   "title": "Phishing header analysis",
+   "skills": "Received chain, authentication results, alignment, verdict",
+   "time": "30 min",
+   "where": "Browser",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab8"
+  },
+  {
+   "n": 9,
+   "title": "Run a full triage",
+   "skills": "Timeline from three sources and a written verdict",
+   "time": "30 min",
+   "where": "Browser",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab9"
+  },
+  {
+   "n": 10,
+   "title": "Portfolio writeup",
+   "skills": "Publish an honest investigation write-up",
+   "time": "—",
+   "where": "Any",
+   "url": "https://yousefelshetry.github.io/SOC-Foundations/#lab10"
+  }
+ ],
+ "domains": [
+  {
+   "id": "D1",
+   "num": 1,
+   "name": "Incident Handling",
+   "hours": 30,
+   "key": "incident",
+   "description": "Fundamental skills to handle and respond to computer security incidents: principles and techniques for detecting and responding to current and emerging threats, including network, malicious-code and insider incidents.",
+   "modules": [
+    {
+     "name": "Introduction to Incident Handling and Response",
+     "lessons": [
+      1,
       10,
-      "Short checks at the start of modules."
-    ]
-  ],
-  "modules": [
-    {
-      "id": "M0",
-      "name": "Orientation & Lab Build",
-      "hours": 4,
-      "theory": 1,
-      "practical": 3,
-      "days": "Day 1",
-      "focus": "Rules of engagement, range architecture, virtual machines, lab networking and learning platforms.",
-      "labs": [
-        [
-          "L0.1 Build your VMs",
-          "1.5 h",
-          "Import Kali and Windows 11 client, connect to the lab VLAN and take clean snapshots.",
-          "Screenshots of both VMs and snapshots"
-        ],
-        [
-          "L0.2 Map the range",
-          "0.5 h",
-          "Test reachability between lab zones through OPNsense; record permitted paths.",
-          "Reachability table"
-        ],
-        [
-          "L0.3 Platform accounts",
-          "1 h",
-          "Create accounts on approved learning platforms and complete one introductory room.",
-          "Learning-platform profile list"
-        ]
-      ]
+      18,
+      19
+     ],
+     "labs": [
+      0
+     ],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "Overview of Information Security Concepts"
+      },
+      {
+       "code": "1.2",
+       "title": "Understanding Information Security Threats and Attack Vectors"
+      },
+      {
+       "code": "1.3",
+       "title": "Understanding Information Security Incident"
+      },
+      {
+       "code": "1.4",
+       "title": "Overview of Incident Management"
+      },
+      {
+       "code": "1.5",
+       "title": "Overview of Vulnerability Management"
+      },
+      {
+       "code": "1.6",
+       "title": "Overview of Threat Assessment"
+      },
+      {
+       "code": "1.7",
+       "title": "Understanding Risk Management"
+      },
+      {
+       "code": "1.8",
+       "title": "Understanding Incident Response Automation and Orchestration"
+      },
+      {
+       "code": "1.9",
+       "title": "Incident Handling and Response Best Practices"
+      },
+      {
+       "code": "1.10",
+       "title": "Overview of Standards"
+      },
+      {
+       "code": "1.11",
+       "title": "Overview of Cybersecurity Frameworks"
+      },
+      {
+       "code": "1.12",
+       "title": "Importance of Laws in Incident Handling"
+      },
+      {
+       "code": "1.13",
+       "title": "Incident Handling and Legal Compliance"
+      }
+     ],
+     "code": "1",
+     "id": "D1-M1"
     },
     {
-      "id": "M1",
-      "name": "CERT Operations & Incident Management",
-      "hours": 8,
-      "theory": 4,
-      "practical": 4,
-      "days": "Days 1–2",
-      "focus": "CERT vs CSIRT vs SOC, incident lifecycle, classification, severity, advisories, TLP, coordination and critical-infrastructure response.",
-      "labs": [
-        [
-          "L1.1 Run a CERT ticket desk",
-          "1.5 h",
-          "Create case templates in TheHive and classify 15 prepared incident reports using a severity matrix.",
-          "Classified and prioritised incident queue"
-        ],
-        [
-          "L1.2 Publish a sector advisory",
-          "1 h",
-          "Select a CISA KEV vulnerability, score it with CVSS 4.0 and prepare a one-page TLP-marked advisory.",
-          "Sector advisory PDF"
-        ],
-        [
-          "L1.3 Coordination tabletop",
-          "1.5 h",
-          "Simulate a sector-wide ransomware event involving a national CERT, sector CERT and affected organisations.",
-          "Communication flow diagram and timeline"
-        ]
-      ]
+     "name": "Incident Handling and Response Process",
+     "lessons": [
+      9,
+      10
+     ],
+     "labs": [
+      9
+     ],
+     "topics": [
+      {
+       "code": "2.1",
+       "title": "Overview of Incident Handling and Response (IH&R) Process"
+      },
+      {
+       "code": "2.2",
+       "title": "Step 1: Preparation for Incident Handling and Response"
+      },
+      {
+       "code": "2.3",
+       "title": "Step 2: Incident Recording and Assignment"
+      },
+      {
+       "code": "2.4",
+       "title": "Step 3: Incident Triage"
+      },
+      {
+       "code": "2.5",
+       "title": "Step 4: Notification"
+      },
+      {
+       "code": "2.6",
+       "title": "Step 5: Containment"
+      },
+      {
+       "code": "2.7",
+       "title": "Step 6: Evidence Gathering and Forensics Analysis"
+      },
+      {
+       "code": "2.8",
+       "title": "Step 7: Eradication"
+      },
+      {
+       "code": "2.9",
+       "title": "Step 8: Recovery"
+      },
+      {
+       "code": "2.10",
+       "title": "Step 9: Post-Incident Activities"
+      }
+     ],
+     "code": "2",
+     "id": "D1-M2"
     },
     {
-      "id": "M2",
-      "name": "Cybersecurity & OS Security Fundamentals",
-      "hours": 18,
-      "theory": 6,
-      "practical": 12,
-      "days": "Days 3–5",
-      "focus": "Security principles, Linux, Windows, PowerShell, processes, services, permissions, Active Directory, GPOs, logging and hardening.",
-      "labs": [
-        [
-          "L2.1 Linux CLI drills",
-          "3 h",
-          "Practice navigation, files, permissions, pipes and grep; complete OverTheWire Bandit levels 0–15.",
-          "Bandit progress and command notes"
-        ],
-        [
-          "L2.2 Linux administration",
-          "3 h",
-          "Manage users, sudo, services, packages, scheduled backups, firewall rules and an Nginx Docker service.",
-          "Backup script, firewall rules and runbook"
-        ],
-        [
-          "L2.3 Windows administration",
-          "2 h",
-          "Use PowerShell and Sysinternals; inspect services, processes, users, groups and Event Viewer.",
-          "Windows administration checklist"
-        ],
-        [
-          "L2.4 Build Active Directory",
-          "3 h",
-          "Build a domain controller, DNS, OUs, users, groups and GPOs; join a client and configure AD CS.",
-          "Domain diagram and GPO report"
-        ],
-        [
-          "L2.5 Hardening baseline",
-          "1 h",
-          "Assess Windows and Linux against security baselines, remediate top findings and rescore.",
-          "Before-and-after hardening scores"
-        ]
-      ]
+     "name": "Handling and Responding to Malware Incidents",
+     "lessons": [
+      14,
+      15
+     ],
+     "labs": [
+      2,
+      7
+     ],
+     "topics": [
+      {
+       "code": "3.1",
+       "title": "Overview of Malware Incident Response"
+      },
+      {
+       "code": "3.2",
+       "title": "Preparation for Handling Malware Incidents"
+      },
+      {
+       "code": "3.3",
+       "title": "Detecting Malware Incidents"
+      },
+      {
+       "code": "3.4",
+       "title": "Containment of Malware Incidents"
+      },
+      {
+       "code": "3.5",
+       "title": "Eradication of Malware Incidents"
+      },
+      {
+       "code": "3.6",
+       "title": "Recovery after Malware Incidents"
+      },
+      {
+       "code": "3.7",
+       "title": "Guidelines for Preventing Malware Incidents"
+      }
+     ],
+     "code": "3",
+     "id": "D1-M3"
     },
     {
-      "id": "M3",
-      "name": "Cryptography & Public Key Infrastructure",
-      "hours": 5,
-      "theory": 1.5,
-      "practical": 3.5,
-      "days": "Day 6",
-      "focus": "Encoding, hashing, encryption, symmetric and asymmetric cryptography, certificates, PKI, password hashes and TLS.",
-      "labs": [
-        [
-          "L3.1 Encode, hash and verify",
-          "0.75 h",
-          "Use CyberChef for Base64, hex and URL encoding; verify file integrity with SHA-256.",
-          "Encoding, hashing and encryption comparison"
-        ],
-        [
-          "L3.2 Password-hash lab",
-          "0.75 h",
-          "Work with prepared MD5, NTLM and bcrypt hashes using John and Hashcat in the isolated lab.",
-          "Cracking-time comparison and password recommendation"
-        ],
-        [
-          "L3.3 Encrypt and sign",
-          "1 h",
-          "Use OpenSSL and GPG to encrypt, decrypt, sign and verify training files.",
-          "Signed and encrypted file exchange"
-        ],
-        [
-          "L3.4 Build a PKI",
-          "1 h",
-          "Issue a certificate to Nginx and inspect a TLS handshake in Wireshark; enable disk encryption in the lab.",
-          "Working HTTPS site and handshake capture"
-        ]
-      ]
+     "name": "Handling and Responding to Email Security Incidents",
+     "lessons": [
+      3,
+      13
+     ],
+     "labs": [
+      8
+     ],
+     "topics": [
+      {
+       "code": "4.1",
+       "title": "Overview of Email Security Incidents"
+      },
+      {
+       "code": "4.2",
+       "title": "Preparation for Handling Email Security Incidents"
+      },
+      {
+       "code": "4.3",
+       "title": "Detection and Containment of Email Security Incidents"
+      },
+      {
+       "code": "4.4",
+       "title": "Eradication of Email Security Incidents"
+      },
+      {
+       "code": "4.5",
+       "title": "Recovery after Email Security Incidents"
+      }
+     ],
+     "code": "4",
+     "id": "D1-M4"
     },
     {
-      "id": "M4",
-      "name": "Network Security & Monitoring",
-      "hours": 22,
-      "theory": 7,
-      "practical": 15,
-      "days": "Days 6–10",
-      "focus": "Network architecture, protocols, subnetting, VLANs, routing, firewalls, IDS/IPS, wireless, VPNs, containers, traffic and centralized logs.",
-      "labs": [
-        [
-          "L4.1 Build a secure campus",
-          "3 h",
-          "Build VLANs, inter-VLAN routing, OSPF, NAT, ACLs, port security and SSH management in Packet Tracer.",
-          "Working Packet Tracer topology"
-        ],
-        [
-          "L4.2 Subnetting drill",
-          "0.5 h",
-          "Complete a timed subnetting exercise for a sector network.",
-          "Subnetting score sheet"
-        ],
-        [
-          "L4.3 Packet analysis",
-          "2.5 h",
-          "Capture TCP, DNS and HTTP traffic; investigate a training PCAP with Wireshark and tcpdump.",
-          "Analysis answers and Wireshark filters"
-        ],
-        [
-          "L4.4 Scanning and detection",
-          "1.5 h",
-          "Scan the isolated Corporate zone and correlate activity with IDS alerts.",
-          "Scan report and matching alerts"
-        ],
-        [
-          "L4.5 Firewalls and zones",
-          "2 h",
-          "Configure OPNsense, UFW and Windows Firewall rules; verify permitted and blocked paths.",
-          "Firewall rule matrix and verification"
-        ],
-        [
-          "L4.6 IDS rules",
-          "1.5 h",
-          "Write and test Suricata rules, then tune one false positive.",
-          "Rule file and test evidence"
-        ],
-        [
-          "L4.7 Wireless security",
-          "1.5 h",
-          "Use the virtual WiFiChallenge lab to study WPA2 and rogue access-point detection.",
-          "Capture and detection notes"
-        ],
-        [
-          "L4.8 VPN and containers",
-          "1.5 h",
-          "Configure WireGuard and scan container images with Docker Bench and Trivy.",
-          "Container and VPN findings"
-        ],
-        [
-          "L4.9 Central logs and troubleshooting",
-          "1 h",
-          "Forward OPNsense, Linux and Windows logs to Wazuh; troubleshoot DNS and routing.",
-          "Working log pipeline"
-        ]
-      ]
+     "name": "Handling and Responding to Network Security Incidents",
+     "lessons": [
+      2,
+      16
+     ],
+     "labs": [
+      3
+     ],
+     "topics": [
+      {
+       "code": "5.1",
+       "title": "Overview of Network Security Incidents"
+      },
+      {
+       "code": "5.2",
+       "title": "Preparation for Handling Network Security Incidents"
+      },
+      {
+       "code": "5.3",
+       "title": "Detection and Validation of Network Security Incidents"
+      },
+      {
+       "code": "5.4",
+       "title": "Handling Unauthorized Access Incidents"
+      },
+      {
+       "code": "5.5",
+       "title": "Handling Inappropriate Usage Incidents"
+      },
+      {
+       "code": "5.6",
+       "title": "Handling Denial-of-Service Incidents"
+      },
+      {
+       "code": "5.7",
+       "title": "Handling Wireless Network Security Incidents"
+      }
+     ],
+     "code": "5",
+     "id": "D1-M5"
     },
     {
-      "id": "M5",
-      "name": "Cloud Security — Azure Focus",
-      "hours": 8,
-      "theory": 2,
-      "practical": 6,
-      "days": "Days 10–11",
-      "focus": "Cloud service models, shared responsibility, Azure networking, identity, access, posture management and cloud detection.",
-      "labs": [
-        [
-          "L5.1 Build a secure VNet",
-          "1.5 h",
-          "Create a resource group, VNet, subnets, NSGs and test VMs with restricted access and budget alerts.",
-          "Cloud architecture screenshot and NSG rules"
-        ],
-        [
-          "L5.2 Identity first",
-          "1.5 h",
-          "Configure Entra ID users, groups, MFA, Conditional Access and least-privilege RBAC.",
-          "Identity access matrix"
-        ],
-        [
-          "L5.3 Cloud posture",
-          "1.5 h",
-          "Review Defender for Cloud recommendations, Azure Policy and Key Vault.",
-          "Before-and-after secure score"
-        ],
-        [
-          "L5.4 Cloud detection",
-          "1.5 h",
-          "Connect sign-in and activity logs to Sentinel; write KQL hunts and an analytics rule.",
-          "Two KQL queries and an analytics rule"
-        ]
-      ]
+     "name": "Handling and Responding to Web Application Security Incidents",
+     "lessons": [
+      3,
+      6
+     ],
+     "labs": [
+      5
+     ],
+     "topics": [
+      {
+       "code": "6.1",
+       "title": "Overview of Web Application Incident Handling"
+      },
+      {
+       "code": "6.2",
+       "title": "Web Application Security Threats and Attacks"
+      },
+      {
+       "code": "6.3",
+       "title": "Preparation to Handle Web Application Security Incidents"
+      },
+      {
+       "code": "6.4",
+       "title": "Detecting and Analyzing Web Application Security Incidents"
+      },
+      {
+       "code": "6.5",
+       "title": "Containment of Web Application Security Incidents"
+      },
+      {
+       "code": "6.6",
+       "title": "Eradication of Web Application Security Incidents"
+      },
+      {
+       "code": "6.7",
+       "title": "Recovery from Web Application Security Incidents"
+      },
+      {
+       "code": "6.8",
+       "title": "Best Practices for Securing Web Applications"
+      }
+     ],
+     "code": "6",
+     "id": "D1-M6"
     },
     {
-      "id": "M6",
-      "name": "Offensive Security & Penetration Testing",
-      "hours": 28,
-      "theory": 7,
-      "practical": 21,
-      "days": "Days 11–16",
-      "focus": "Ethical hacking scope, reconnaissance, scanning, enumeration, vulnerability analysis, exploitation, Active Directory, web testing, malware triage and reporting.",
-      "labs": [
-        [
-          "L6.1 Reconnaissance and OSINT",
-          "2 h",
-          "Perform passive research on a trainer-approved domain and active enumeration against lab DNS only.",
-          "Reconnaissance report and target list"
-        ],
-        [
-          "L6.2 Scan and enumerate",
-          "2.5 h",
-          "Use Nmap and approved enumeration tools against Metasploitable and GOAD-Light.",
-          "Enumeration sheet per host"
-        ],
-        [
-          "L6.3 Vulnerability analysis",
-          "2 h",
-          "Scan lab assets and prioritise findings using CVSS, EPSS and CISA KEV context.",
-          "Prioritised vulnerability list"
-        ],
-        [
-          "L6.4 System hacking",
-          "2.5 h",
-          "Exploit intentionally vulnerable lab systems and document privilege boundaries.",
-          "Lab exploitation log and evidence"
-        ],
-        [
-          "L6.5 Active Directory attacks",
-          "3 h",
-          "Study common AD attack paths in GOAD-Light and document defensive observations.",
-          "Attack-path analysis"
-        ],
-        [
-          "L6.6 Web application testing",
-          "4 h",
-          "Complete selected PortSwigger and DVWA exercises for SQLi, path traversal, access control and XSS.",
-          "Solved-lab list and evidence"
-        ],
-        [
-          "L6.7 Sniffing and session security",
-          "1.5 h",
-          "Demonstrate traffic interception and session risks inside the isolated Corporate lab.",
-          "Before-and-after captures"
-        ],
-        [
-          "L6.8 Evasion and DoS concepts",
-          "1 h",
-          "Observe detection behavior using controlled lab traffic and a local honeypot.",
-          "Evasion and detection results"
-        ],
-        [
-          "L6.9 Malware triage",
-          "0.5 h",
-          "Perform static triage on a trainer-provided sample in FLARE-VM; do not execute unknown files.",
-          "Malware triage card"
-        ],
-        [
-          "L6.10 Challenge and report",
-          "2 h",
-          "Complete a timed approved lab challenge and produce a professional report mapped to ATT&CK.",
-          "Penetration-test report"
-        ]
-      ]
+     "name": "Handling and Responding to Cloud Security Incidents",
+     "lessons": [
+      17
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "7.1",
+       "title": "Cloud Computing Concepts"
+      },
+      {
+       "code": "7.2",
+       "title": "Overview of Handling Cloud Security Incidents"
+      },
+      {
+       "code": "7.3",
+       "title": "Cloud Security Threats and Attacks"
+      },
+      {
+       "code": "7.4",
+       "title": "Preparation for Handling Cloud Security Incidents"
+      },
+      {
+       "code": "7.5",
+       "title": "Detecting and Analyzing Cloud Security Incidents"
+      },
+      {
+       "code": "7.6",
+       "title": "Containment of Cloud Security Incidents"
+      },
+      {
+       "code": "7.7",
+       "title": "Eradication of Cloud Security Incidents"
+      },
+      {
+       "code": "7.8",
+       "title": "Recovering from Cloud Security Incidents"
+      },
+      {
+       "code": "7.9",
+       "title": "Best Practices Against Cloud-based Incidents"
+      }
+     ],
+     "code": "7",
+     "id": "D1-M7"
     },
     {
-      "id": "M7",
-      "name": "Defensive Security — SOC, SIEM & Forensics",
-      "hours": 28,
-      "theory": 7,
-      "practical": 21,
-      "days": "Days 16–21",
-      "focus": "SOC operations, log collection, SIEM, Splunk searches, alert triage, detection engineering, threat intelligence integration and digital forensics.",
-      "labs": [
-        [
-          "L7.1 Log collection",
-          "2.5 h",
-          "Collect Sysmon, Windows audit, Linux auditd and OPNsense logs in Splunk.",
-          "Data sources visible in Splunk"
-        ],
-        [
-          "L7.2 Splunk SPL",
-          "2.5 h",
-          "Use search, stats, timechart, eval and lookups; build a SOC dashboard.",
-          "Dashboard and saved searches"
-        ],
-        [
-          "L7.3 BOTS investigation",
-          "3 h",
-          "Investigate web defacement and ransomware scenarios in Boss of the SOC data.",
-          "Answer sheet and attack timeline"
-        ],
-        [
-          "L7.4 Detection engineering",
-          "3 h",
-          "Run approved Atomic Red Team simulations in the lab; write Splunk alerts and Sigma rules; map coverage.",
-          "Detection rules and ATT&CK coverage layer"
-        ],
-        [
-          "L7.5 SIEM use cases",
-          "2.5 h",
-          "Triage network, host, application, insider and compliance alert scenarios.",
-          "Five alert triage notes"
-        ],
-        [
-          "L7.6 Tier 1 triage shift",
-          "1.5 h",
-          "Work a simulated alert queue, classify alerts, escalate or close and tune a noisy rule.",
-          "Shift handover report"
-        ],
-        [
-          "L7.7 Threat intelligence in SOC",
-          "1 h",
-          "Load approved training indicators from MISP into Splunk and create a match alert.",
-          "IOC match alert"
-        ],
-        [
-          "L7.8 Digital forensics",
-          "4 h",
-          "Practice chain of custody, forensic acquisition, hashing, timelines and memory triage using training images.",
-          "Forensic report"
-        ],
-        [
-          "L7.9 Practical test",
-          "1 h",
-          "Complete a timed CyberDefenders or BOTS investigation.",
-          "Practical test score"
-        ]
-      ]
-    },
-    {
-      "id": "M8",
-      "name": "Incident Handling Playbooks",
-      "hours": 14,
-      "theory": 4,
-      "practical": 10,
-      "days": "Days 21–23",
-      "focus": "Incident handling lifecycle, playbooks, phishing, malware, network, web, cloud and insider incidents, containment and recovery.",
-      "labs": [
-        [
-          "L8.1 Playbook build",
-          "1 h",
-          "Create a team playbook with roles, decision points, notification thresholds and evidence rules.",
-          "Incident playbook v1"
-        ],
-        [
-          "L8.2 Malware/ransomware response",
-          "2 h",
-          "Detect a lab simulator, isolate the host, remove persistence and restore a clean snapshot.",
-          "TheHive case with timeline"
-        ],
-        [
-          "L8.3 Email incident",
-          "1.5 h",
-          "Analyse a training email, inspect headers and indicators, and scope other recipients.",
-          "Phishing analysis report"
-        ],
-        [
-          "L8.4 Network incidents",
-          "1.5 h",
-          "Investigate prepared PCAPs for suspicious authentication, denial-of-service and rogue access-point events.",
-          "Network incident notes"
-        ],
-        [
-          "L8.5 Web application incident",
-          "1.5 h",
-          "Use Apache logs to investigate a simulated web-shell incident and document remediation.",
-          "Root-cause and remediation evidence"
-        ],
-        [
-          "L8.6 Cloud incident",
-          "1 h",
-          "Investigate a simulated Entra ID compromise and recommend identity containment steps.",
-          "Cloud incident checklist"
-        ],
-        [
-          "L8.7 Insider threat",
-          "1 h",
-          "Investigate simulated off-hours data movement and practice HR/legal coordination.",
-          "Insider-threat investigation report"
-        ],
-        [
-          "L8.8 Tabletop",
-          "0.5 h",
-          "Run a short Backdoors & Breaches exercise and record lessons learned.",
-          "Lessons-learned list"
-        ]
-      ]
-    },
-    {
-      "id": "M9",
-      "name": "Cyber Threat Intelligence",
-      "hours": 10,
-      "theory": 3,
-      "practical": 7,
-      "days": "Days 23–25",
-      "focus": "Intelligence requirements, collection, processing, analysis, IOC evaluation, ATT&CK mapping, reporting and sharing.",
-      "labs": [
-        [
-          "L9.1 Intelligence requirements",
-          "1 h",
-          "Write priority intelligence requirements and a collection plan for one critical sector.",
-          "PIRs and collection plan"
-        ],
-        [
-          "L9.2 Collect and process",
-          "2 h",
-          "Create a MISP event from a public threat report with tagged indicators and handling markings.",
-          "MISP event"
-        ],
-        [
-          "L9.3 Analyse indicators",
-          "1.5 h",
-          "Pivot approved indicators and apply the Diamond Model and Pyramid of Pain.",
-          "Threat analysis worksheet"
-        ],
-        [
-          "L9.4 TTP mapping",
-          "1 h",
-          "Map observed behaviors to ATT&CK and identify detection gaps.",
-          "ATT&CK gap layer and detection ideas"
-        ],
-        [
-          "L9.5 Report and share",
-          "1.5 h",
-          "Prepare strategic and tactical reports and export a structured indicator feed.",
-          "Two reports and a feed"
-        ]
-      ]
-    },
-    {
-      "id": "M10",
-      "name": "IoT & OT/ICS Security",
-      "hours": 10,
-      "theory": 3.5,
-      "practical": 6.5,
-      "days": "Days 25–26",
-      "focus": "IoT communication, MQTT, OT architecture, Purdue levels, Modbus, industrial monitoring, safety and incident response.",
-      "labs": [
-        [
-          "L10.1 IoT protocol security",
-          "1.5 h",
-          "Secure a training MQTT broker with TLS and authentication; inspect sample traffic.",
-          "Before-and-after captures"
-        ],
-        [
-          "L10.2 Map the plant",
-          "1 h",
-          "Map the simulated plant to Purdue levels and define zones and conduits.",
-          "Zone and conduit diagram"
-        ],
-        [
-          "L10.3 Modbus in practice",
-          "2 h",
-          "Decode Modbus/TCP and interact only with the simulated process.",
-          "Register map and impact notes"
-        ],
-        [
-          "L10.4 OT detection",
-          "1 h",
-          "Create an alert for Modbus write activity and deploy a lab honeypot.",
-          "Working OT alert"
-        ],
-        [
-          "L10.5 OT incident tabletop",
-          "1 h",
-          "Decide safety-first containment for a simulated incident affecting a water utility.",
-          "OT decision log"
-        ]
-      ]
-    },
-    {
-      "id": "M11",
-      "name": "AI in Cybersecurity & AI Risk",
-      "hours": 7,
-      "theory": 3,
-      "practical": 4,
-      "days": "Days 26–27",
-      "focus": "AI/ML fundamentals, anomaly detection, phishing classification, AI-assisted triage, model limitations, privacy and responsible AI risk management.",
-      "labs": [
-        [
-          "L11.1 Anomaly detection",
-          "1.5 h",
-          "Use a Colab notebook and a public training dataset to test Isolation Forest and review false positives.",
-          "Notebook and FP/FN table"
-        ],
-        [
-          "L11.2 Phishing classifier",
-          "1 h",
-          "Build a simple TF-IDF and logistic-regression phishing classifier and test limitations.",
-          "Accuracy and failure examples"
-        ],
-        [
-          "L11.3 AI-assisted triage",
-          "0.5 h",
-          "Summarise sample alerts with an LLM and verify every claim against source logs.",
-          "Verified summary and risk notes"
-        ],
-        [
-          "L11.4 AI risk register",
-          "1 h",
-          "Assess a sector AI use case against NIST AI RMF and relevant AI security guidance.",
-          "AI risk register"
-        ]
-      ]
-    },
-    {
-      "id": "M12",
-      "name": "GRC & ISO/IEC 27001 ISMS",
-      "hours": 10,
-      "theory": 5,
-      "practical": 5,
-      "days": "Days 28–29",
-      "focus": "ISMS scope, context, risk assessment, treatment, Statement of Applicability, policies, internal audit and continual improvement.",
-      "labs": [
-        [
-          "L12.1 Context and scope",
-          "0.75 h",
-          "Identify interested parties and define the ISMS scope.",
-          "ISMS scope document"
-        ],
-        [
-          "L12.2 Risk assessment",
-          "1.5 h",
-          "Build an asset register, assess risks and prepare a treatment plan.",
-          "Risk register and treatment plan"
-        ],
-        [
-          "L12.3 Statement of Applicability",
-          "1 h",
-          "Map selected treatments to Annex A controls and justify applicability.",
-          "Statement of Applicability"
-        ],
-        [
-          "L12.4 Policies",
-          "0.75 h",
-          "Draft information security and access control policies with procedures.",
-          "Two policies and procedures"
-        ],
-        [
-          "L12.5 Internal audit",
-          "1 h",
-          "Audit evidence from earlier labs, record nonconformities and corrective actions.",
-          "Internal audit report"
-        ]
-      ]
-    },
-    {
-      "id": "CAP",
-      "name": "Capstone — Sectoral CERT Cyber-Crisis Exercise",
-      "hours": 8,
-      "theory": 0,
-      "practical": 8,
-      "days": "Days 29–30",
-      "focus": "A full-team, multi-stage cyber crisis affecting critical infrastructure. Trainees coordinate technical response, sector communications, safety and reporting.",
-      "labs": [
-        [
-          "C1 Master incident case",
-          "1 h",
-          "Open a master case, assign roles and agree rules of engagement.",
-          "Master case and role roster"
-        ],
-        [
-          "C2 Intelligence and detection",
-          "1.5 h",
-          "Receive a CERT advisory and indicators; enrich them, hunt and correlate with SOC telemetry.",
-          "IOC enrichment and hunt notes"
-        ],
-        [
-          "C3 Multi-vector investigation",
-          "2 h",
-          "Investigate phishing, endpoint beaconing, Active Directory, web and OT injects in the range.",
-          "Evidence timeline and scope"
-        ],
-        [
-          "C4 Containment and recovery",
-          "1.5 h",
-          "Make coordinated containment, eradication and recovery decisions with OT safety prioritized.",
-          "Decision log and recovery checklist"
-        ],
-        [
-          "C5 Executive and regulator communications",
-          "1 h",
-          "Prepare a situation report, approved holding statement and notification draft.",
-          "Situation report and communications pack"
-        ],
-        [
-          "C6 Final report and briefing",
-          "1 h",
-          "Present findings, lessons learned and risk-register updates to exercise control.",
-          "Final incident report and team briefing"
-        ]
-      ]
+     "name": "Handling and Responding to Insider Threats",
+     "lessons": [
+      9,
+      12
+     ],
+     "labs": [
+      1,
+      9
+     ],
+     "topics": [
+      {
+       "code": "8.1",
+       "title": "Introduction to Insider Threats"
+      },
+      {
+       "code": "8.2",
+       "title": "Preparation for Handling Insider Threats"
+      },
+      {
+       "code": "8.3",
+       "title": "Detecting and Analyzing Insider Threats"
+      },
+      {
+       "code": "8.4",
+       "title": "Containment of Insider Threats"
+      },
+      {
+       "code": "8.5",
+       "title": "Eradication of Insider Threats"
+      },
+      {
+       "code": "8.6",
+       "title": "Recovery after Insider Attacks"
+      },
+      {
+       "code": "8.7",
+       "title": "Best Practices Against Insider Threats"
+      }
+     ],
+     "code": "8",
+     "id": "D1-M8"
     }
+   ],
+   "platforms": [
+    {
+     "name": "LetsDefend",
+     "what": "SOC analyst alert queues and IR playbooks",
+     "url": "https://letsdefend.io/"
+    },
+    {
+     "name": "CyberDefenders",
+     "what": "Blue-team DFIR investigation challenges",
+     "url": "https://cyberdefenders.org/"
+    },
+    {
+     "name": "NIST SP 800-61 Rev. 3",
+     "what": "Incident response recommendations",
+     "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    },
+    {
+     "name": "TheHive",
+     "what": "Case management for incident tickets",
+     "url": "https://strangebee.com/thehive/"
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "num": 2,
+   "name": "Network Security Fundamentals",
+   "hours": 30,
+   "key": "network",
+   "description": "Helps IT professionals protect digital business assets, detect and respond to cyber threats, and use threat intelligence to predict them. Participants build a comprehensive network defence with hands-on labs on major network security tools and techniques.",
+   "modules": [
+    {
+     "name": "Network Attacks and Defense Strategies",
+     "lessons": [
+      1,
+      2
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "Essential terminologies related to network security attacks"
+      },
+      {
+       "code": "1.2",
+       "title": "Examples of network-level attack techniques"
+      },
+      {
+       "code": "1.3",
+       "title": "Examples of application-level attack techniques"
+      },
+      {
+       "code": "1.4",
+       "title": "Examples of social engineering attack techniques"
+      },
+      {
+       "code": "1.5",
+       "title": "Examples of email attack techniques"
+      },
+      {
+       "code": "1.6",
+       "title": "Examples of mobile device-specific attack techniques"
+      },
+      {
+       "code": "1.7",
+       "title": "Examples of cloud-specific attack techniques"
+      },
+      {
+       "code": "1.8",
+       "title": "Examples of wireless network-specific attack techniques"
+      },
+      {
+       "code": "1.9",
+       "title": "Attacker's hacking methodologies and frameworks"
+      },
+      {
+       "code": "1.10",
+       "title": "Fundamental goal, benefits and challenges in network defense"
+      },
+      {
+       "code": "1.11",
+       "title": "Continual / adaptive security strategy"
+      },
+      {
+       "code": "1.12",
+       "title": "Defense-in-depth security strategy"
+      }
+     ],
+     "code": "1",
+     "id": "D2-M1"
+    },
+    {
+     "name": "Administrative Network Security",
+     "lessons": [
+      20
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "2.1",
+       "title": "Obtaining compliance with regulatory frameworks and standards"
+      },
+      {
+       "code": "2.2",
+       "title": "Regulatory frameworks, laws and acts"
+      },
+      {
+       "code": "2.3",
+       "title": "Designing and developing security policies"
+      },
+      {
+       "code": "2.4",
+       "title": "Conducting security and awareness training"
+      },
+      {
+       "code": "2.5",
+       "title": "Implementing other administrative security measures"
+      }
+     ],
+     "code": "2",
+     "id": "D2-M2"
+    },
+    {
+     "name": "Technical Network Security",
+     "lessons": [
+      2,
+      3
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "3.1",
+       "title": "Access control principles, terminologies and models"
+      },
+      {
+       "code": "3.2",
+       "title": "Access control in today's distributed and mobile computing world"
+      },
+      {
+       "code": "3.3",
+       "title": "Identity and Access Management (IAM)"
+      },
+      {
+       "code": "3.4",
+       "title": "Cryptographic security techniques"
+      },
+      {
+       "code": "3.5",
+       "title": "Cryptographic algorithms"
+      },
+      {
+       "code": "3.6",
+       "title": "Security benefits of network segmentation"
+      },
+      {
+       "code": "3.7",
+       "title": "Essential network security solutions"
+      },
+      {
+       "code": "3.8",
+       "title": "Essential network security protocols"
+      }
+     ],
+     "code": "3",
+     "id": "D2-M3"
+    },
+    {
+     "name": "Network Perimeter Security",
+     "lessons": [
+      16
+     ],
+     "labs": [
+      3
+     ],
+     "topics": [
+      {
+       "code": "4.1",
+       "title": "Firewall security concerns, capabilities and limitations"
+      },
+      {
+       "code": "4.2",
+       "title": "Types of firewall technologies and their usage"
+      },
+      {
+       "code": "4.3",
+       "title": "Firewall topologies and their usage"
+      },
+      {
+       "code": "4.4",
+       "title": "Hardware, software, host, network, internal and external firewalls"
+      },
+      {
+       "code": "4.5",
+       "title": "Selecting firewalls by deep traffic inspection capability"
+      },
+      {
+       "code": "4.6",
+       "title": "Firewall implementation and deployment process"
+      },
+      {
+       "code": "4.7",
+       "title": "Best practices for secure firewall implementation and deployment"
+      },
+      {
+       "code": "4.8",
+       "title": "Firewall administration concepts"
+      },
+      {
+       "code": "4.9",
+       "title": "Role, capabilities, limitations and concerns in IDS deployment"
+      },
+      {
+       "code": "4.10",
+       "title": "IDS classification"
+      },
+      {
+       "code": "4.11",
+       "title": "Components of IDS"
+      },
+      {
+       "code": "4.12",
+       "title": "Effective deployment of network- and host-based IDS"
+      },
+      {
+       "code": "4.13",
+       "title": "Dealing with false-positive and false-negative IDS/IPS alerts"
+      },
+      {
+       "code": "4.14",
+       "title": "Selecting an appropriate IDS/IPS solution"
+      },
+      {
+       "code": "4.15",
+       "title": "NIDS and HIDS solutions and their detection capabilities"
+      },
+      {
+       "code": "4.16",
+       "title": "Router and switch security measures and best practices"
+      },
+      {
+       "code": "4.17",
+       "title": "Zero Trust with Software-Defined Perimeter (SDP)"
+      }
+     ],
+     "code": "4",
+     "id": "D2-M4"
+    },
+    {
+     "name": "Endpoint Security: Windows Systems",
+     "lessons": [
+      4
+     ],
+     "labs": [
+      0,
+      1,
+      2
+     ],
+     "topics": [
+      {
+       "code": "5.1",
+       "title": "Windows OS and security concerns"
+      },
+      {
+       "code": "5.2",
+       "title": "Windows security components"
+      },
+      {
+       "code": "5.3",
+       "title": "Windows security features"
+      },
+      {
+       "code": "5.4",
+       "title": "Windows security baseline configurations"
+      },
+      {
+       "code": "5.5",
+       "title": "Windows user account and password management"
+      },
+      {
+       "code": "5.6",
+       "title": "Windows patch management"
+      },
+      {
+       "code": "5.7",
+       "title": "User access management"
+      },
+      {
+       "code": "5.8",
+       "title": "Windows OS security hardening techniques"
+      },
+      {
+       "code": "5.9",
+       "title": "Active Directory security best practices"
+      },
+      {
+       "code": "5.10",
+       "title": "Windows network services and protocol security"
+      }
+     ],
+     "code": "5",
+     "id": "D2-M5"
+    },
+    {
+     "name": "Endpoint Security: Linux Systems",
+     "lessons": [
+      4
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "6.1",
+       "title": "Linux OS and security concerns"
+      },
+      {
+       "code": "6.2",
+       "title": "Linux installation and patching"
+      },
+      {
+       "code": "6.3",
+       "title": "Linux OS hardening techniques"
+      },
+      {
+       "code": "6.4",
+       "title": "Linux user access and password management"
+      },
+      {
+       "code": "6.5",
+       "title": "Linux network security and remote access"
+      },
+      {
+       "code": "6.6",
+       "title": "Linux security tools and frameworks"
+      }
+     ],
+     "code": "6",
+     "id": "D2-M6"
+    },
+    {
+     "name": "Endpoint Security: Mobile Devices",
+     "lessons": [
+      15
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "7.1",
+       "title": "Common mobile usage policies in enterprises"
+      },
+      {
+       "code": "7.2",
+       "title": "Security risks and guidelines for enterprise mobile usage policies"
+      },
+      {
+       "code": "7.3",
+       "title": "Enterprise-level mobile security management solutions"
+      },
+      {
+       "code": "7.4",
+       "title": "General security guidelines and best practices on mobile platforms"
+      },
+      {
+       "code": "7.5",
+       "title": "Security guidelines and tools for Android devices"
+      },
+      {
+       "code": "7.6",
+       "title": "Security guidelines and tools for iOS devices"
+      }
+     ],
+     "code": "7",
+     "id": "D2-M7"
+    },
+    {
+     "name": "Endpoint Security: IoT Devices",
+     "lessons": [
+      16
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "8.1",
+       "title": "IoT devices, their need and application areas"
+      },
+      {
+       "code": "8.2",
+       "title": "IoT ecosystem and communication models"
+      },
+      {
+       "code": "8.3",
+       "title": "Security challenges and risks in IoT-enabled environments"
+      },
+      {
+       "code": "8.4",
+       "title": "Security in IoT-enabled environments"
+      },
+      {
+       "code": "8.5",
+       "title": "Security measures for IoT-enabled IT environments"
+      },
+      {
+       "code": "8.6",
+       "title": "IoT security tools and best practices"
+      },
+      {
+       "code": "8.7",
+       "title": "Standards, initiatives and efforts for IoT security"
+      }
+     ],
+     "code": "8",
+     "id": "D2-M8"
+    },
+    {
+     "name": "Administrative Application Security",
+     "lessons": [
+      18
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "9.1",
+       "title": "Application whitelisting and blacklisting"
+      },
+      {
+       "code": "9.2",
+       "title": "Application sandboxing"
+      },
+      {
+       "code": "9.3",
+       "title": "Application patch management"
+      },
+      {
+       "code": "9.4",
+       "title": "Web Application Firewall (WAF)"
+      }
+     ],
+     "code": "9",
+     "id": "D2-M9"
+    },
+    {
+     "name": "Data Security",
+     "lessons": [],
+     "labs": [],
+     "topics": [
+      {
+       "code": "10.1",
+       "title": "Data security and its importance"
+      },
+      {
+       "code": "10.2",
+       "title": "Implementing data access controls"
+      },
+      {
+       "code": "10.3",
+       "title": "Encryption of data at rest"
+      },
+      {
+       "code": "10.4",
+       "title": "Encryption of data in transit"
+      },
+      {
+       "code": "10.4.1",
+       "title": "Data in transit between browser and web server"
+      },
+      {
+       "code": "10.4.2",
+       "title": "Data in transit between database server and web server"
+      },
+      {
+       "code": "10.4.3",
+       "title": "Data in transit in email delivery"
+      },
+      {
+       "code": "10.5",
+       "title": "Data masking concepts"
+      },
+      {
+       "code": "10.6",
+       "title": "Data backup and retention"
+      },
+      {
+       "code": "10.7",
+       "title": "Data destruction concepts"
+      },
+      {
+       "code": "10.8",
+       "title": "Data Loss Prevention concepts"
+      }
+     ],
+     "code": "10",
+     "id": "D2-M10"
+    },
+    {
+     "name": "Enterprise Virtual Network Security",
+     "lessons": [],
+     "labs": [],
+     "topics": [
+      {
+       "code": "11.1",
+       "title": "Evolution of network and security management in virtualized IT"
+      },
+      {
+       "code": "11.2",
+       "title": "Virtualization essential concepts"
+      },
+      {
+       "code": "11.3",
+       "title": "Network Virtualization (NV) security"
+      },
+      {
+       "code": "11.4",
+       "title": "SDN security"
+      },
+      {
+       "code": "11.5",
+       "title": "Network Function Virtualization (NFV) security"
+      },
+      {
+       "code": "11.6",
+       "title": "OS virtualization security"
+      },
+      {
+       "code": "11.7",
+       "title": "Security guidelines and best practices for containers"
+      },
+      {
+       "code": "11.8",
+       "title": "Security guidelines and best practices for Docker"
+      },
+      {
+       "code": "11.9",
+       "title": "Security guidelines and best practices for Kubernetes"
+      }
+     ],
+     "code": "11",
+     "id": "D2-M11"
+    },
+    {
+     "name": "Enterprise Cloud Security",
+     "lessons": [
+      17
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "12.1",
+       "title": "Cloud computing fundamentals"
+      },
+      {
+       "code": "12.2",
+       "title": "Insights of cloud security"
+      },
+      {
+       "code": "12.3",
+       "title": "Evaluating a CSP for security before consuming cloud services"
+      },
+      {
+       "code": "12.4",
+       "title": "Security in Amazon Web Services (AWS)"
+      },
+      {
+       "code": "12.5",
+       "title": "Security in Microsoft Azure"
+      },
+      {
+       "code": "12.6",
+       "title": "Security in Google Cloud Platform (GCP)"
+      },
+      {
+       "code": "12.7",
+       "title": "General cloud security best practices and tools"
+      }
+     ],
+     "code": "12",
+     "id": "D2-M12"
+    },
+    {
+     "name": "Wireless Network Security",
+     "lessons": [
+      2
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "13.1",
+       "title": "Wireless network fundamentals"
+      },
+      {
+       "code": "13.2",
+       "title": "Wireless network encryption mechanisms"
+      },
+      {
+       "code": "13.3",
+       "title": "Wireless network authentication methods"
+      },
+      {
+       "code": "13.4",
+       "title": "Wireless network security measures"
+      }
+     ],
+     "code": "13",
+     "id": "D2-M13"
+    },
+    {
+     "name": "Network Traffic Monitoring and Analysis",
+     "lessons": [
+      2,
+      16
+     ],
+     "labs": [
+      3
+     ],
+     "topics": [
+      {
+       "code": "14.1",
+       "title": "Need and advantages of network traffic monitoring"
+      },
+      {
+       "code": "14.2",
+       "title": "Setting up the environment for network monitoring"
+      },
+      {
+       "code": "14.3",
+       "title": "Baseline traffic signatures for normal and suspicious traffic"
+      },
+      {
+       "code": "14.4",
+       "title": "Monitoring and analysing suspicious traffic with Wireshark"
+      },
+      {
+       "code": "14.5",
+       "title": "Network performance and bandwidth monitoring tools and techniques"
+      }
+     ],
+     "code": "14",
+     "id": "D2-M14"
+    },
+    {
+     "name": "Network Logs Monitoring and Analysis",
+     "lessons": [
+      5,
+      6,
+      7
+     ],
+     "labs": [
+      1,
+      5,
+      6
+     ],
+     "topics": [
+      {
+       "code": "15.1",
+       "title": "Logging concepts"
+      },
+      {
+       "code": "15.2",
+       "title": "Log monitoring and analysis on Windows systems"
+      },
+      {
+       "code": "15.3",
+       "title": "Log monitoring and analysis on Linux"
+      },
+      {
+       "code": "15.4",
+       "title": "Log monitoring and analysis on Mac"
+      },
+      {
+       "code": "15.5",
+       "title": "Log monitoring and analysis in firewalls"
+      },
+      {
+       "code": "15.6",
+       "title": "Log monitoring and analysis on routers"
+      },
+      {
+       "code": "15.7",
+       "title": "Log monitoring and analysis on web servers"
+      },
+      {
+       "code": "15.8",
+       "title": "Centralized log monitoring and analysis"
+      }
+     ],
+     "code": "15",
+     "id": "D2-M15"
+    },
+    {
+     "name": "Appendix A: Computer Network Fundamentals",
+     "lessons": [
+      2,
+      3
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "A.1",
+       "title": "Network fundamental concepts"
+      },
+      {
+       "code": "A.2",
+       "title": "Protocols in the TCP/IP suite"
+      },
+      {
+       "code": "A.3",
+       "title": "IP addressing and port numbers"
+      },
+      {
+       "code": "A.4",
+       "title": "Other network-related terminologies"
+      },
+      {
+       "code": "A.5",
+       "title": "Troubleshooting with network utilities"
+      }
+     ],
+     "code": "A",
+     "id": "D2-MA"
+    },
+    {
+     "name": "Appendix B: Physical Network Security",
+     "lessons": [],
+     "labs": [],
+     "topics": [
+      {
+       "code": "B.1",
+       "title": "Importance of physical security"
+      },
+      {
+       "code": "B.2",
+       "title": "Physical security controls"
+      },
+      {
+       "code": "B.3",
+       "title": "Workplace security"
+      },
+      {
+       "code": "B.4",
+       "title": "Environmental controls"
+      }
+     ],
+     "code": "B",
+     "id": "D2-MB"
+    },
+    {
+     "name": "Appendix C: Virtual Private Network (VPN) Security",
+     "lessons": [],
+     "labs": [],
+     "topics": [
+      {
+       "code": "C.1",
+       "title": "How a VPN works"
+      },
+      {
+       "code": "C.2",
+       "title": "VPN components"
+      },
+      {
+       "code": "C.3",
+       "title": "VPN types and categories"
+      },
+      {
+       "code": "C.4",
+       "title": "Core functions, technologies and topologies of VPN"
+      },
+      {
+       "code": "C.5",
+       "title": "VPN security risks"
+      },
+      {
+       "code": "C.6",
+       "title": "VPN security"
+      },
+      {
+       "code": "C.7",
+       "title": "Deployment, QoS and performance in VPNs"
+      }
+     ],
+     "code": "C",
+     "id": "D2-MC"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "Wireshark sample captures",
+     "what": "PCAPs for traffic analysis practice",
+     "url": "https://wiki.wireshark.org/SampleCaptures"
+    },
+    {
+     "name": "Cisco Packet Tracer",
+     "what": "Network design and device hardening",
+     "url": "https://www.netacad.com/cisco-packet-tracer"
+    },
+    {
+     "name": "CIS Benchmarks",
+     "what": "Windows and Linux hardening baselines",
+     "url": "https://www.cisecurity.org/cis-benchmarks"
+    },
+    {
+     "name": "OverTheWire Bandit",
+     "what": "Linux command-line wargame",
+     "url": "https://overthewire.org/wargames/bandit/"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "num": 3,
+   "name": "Offensive Security",
+   "hours": 32,
+   "key": "offensive",
+   "description": "Participants apply ethical hacking techniques such as threat vector identification, network scanning, OS detection, vulnerability analysis, system hacking and web app hacking to solve a security audit challenge.",
+   "modules": [
+    {
+     "name": "Introduction to Ethical Hacking",
+     "lessons": [
+      1
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "Overview of Information Security"
+      },
+      {
+       "code": "1.2",
+       "title": "Understanding Cyber Kill Chain"
+      },
+      {
+       "code": "1.3",
+       "title": "Understanding Hacking Concepts, Types, and Phases"
+      },
+      {
+       "code": "1.4",
+       "title": "Understanding Ethical Hacking Concepts and Scope"
+      },
+      {
+       "code": "1.5",
+       "title": "Overview of Information Security Controls"
+      },
+      {
+       "code": "1.6",
+       "title": "Information Security Laws and Standards"
+      }
+     ],
+     "code": "1",
+     "id": "D3-M1"
+    },
+    {
+     "name": "Footprinting and Reconnaissance",
+     "lessons": [
+      3
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "2.1",
+       "title": "Overview of Footprinting"
+      },
+      {
+       "code": "2.2",
+       "title": "Footprinting through Search Engines"
+      },
+      {
+       "code": "2.3",
+       "title": "Footprinting through Web Services"
+      },
+      {
+       "code": "2.4",
+       "title": "Footprinting through Social Networking Sites"
+      },
+      {
+       "code": "2.5",
+       "title": "Website Footprinting Techniques"
+      },
+      {
+       "code": "2.6",
+       "title": "Email Footprinting Techniques"
+      },
+      {
+       "code": "2.7",
+       "title": "Whois Footprinting Techniques"
+      },
+      {
+       "code": "2.8",
+       "title": "DNS Footprinting Techniques"
+      },
+      {
+       "code": "2.9",
+       "title": "Network Footprinting Techniques"
+      },
+      {
+       "code": "2.10",
+       "title": "Footprinting through Social Engineering"
+      },
+      {
+       "code": "2.11",
+       "title": "Footprinting Tools"
+      },
+      {
+       "code": "2.12",
+       "title": "Footprinting Countermeasures"
+      }
+     ],
+     "code": "2",
+     "id": "D3-M2"
+    },
+    {
+     "name": "Scanning Networks",
+     "lessons": [
+      2,
+      16
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "3.1",
+       "title": "Overview of Network Scanning"
+      },
+      {
+       "code": "3.2",
+       "title": "Scanning Tools"
+      },
+      {
+       "code": "3.3",
+       "title": "Scanning Techniques for Host Discovery"
+      },
+      {
+       "code": "3.4",
+       "title": "Scanning Techniques for Port and Service Discovery"
+      },
+      {
+       "code": "3.5",
+       "title": "OS Discovery (Banner Grabbing / OS Fingerprinting)"
+      },
+      {
+       "code": "3.6",
+       "title": "Scanning Beyond IDS and Firewall"
+      },
+      {
+       "code": "3.7",
+       "title": "Draw Network Diagrams"
+      }
+     ],
+     "code": "3",
+     "id": "D3-M3"
+    },
+    {
+     "name": "Enumeration",
+     "lessons": [
+      3
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "4.1",
+       "title": "Overview of Enumeration"
+      },
+      {
+       "code": "4.2",
+       "title": "NetBIOS Enumeration"
+      },
+      {
+       "code": "4.3",
+       "title": "SNMP Enumeration"
+      },
+      {
+       "code": "4.4",
+       "title": "LDAP Enumeration"
+      },
+      {
+       "code": "4.5",
+       "title": "NTP and NFS Enumeration"
+      },
+      {
+       "code": "4.6",
+       "title": "SMTP and DNS Enumeration"
+      },
+      {
+       "code": "4.7",
+       "title": "IPsec, VoIP, RPC, Unix/Linux, Telnet, FTP, TFTP, SMB, IPv6 and BGP Enumeration"
+      },
+      {
+       "code": "4.8",
+       "title": "Enumeration Countermeasures"
+      }
+     ],
+     "code": "4",
+     "id": "D3-M4"
+    },
+    {
+     "name": "Vulnerability Analysis",
+     "lessons": [
+      18
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "5.1",
+       "title": "Overview of Vulnerability Assessment"
+      },
+      {
+       "code": "5.2",
+       "title": "Vulnerability Classification and Assessment Types"
+      },
+      {
+       "code": "5.3",
+       "title": "Vulnerability Assessment Solutions and Tools"
+      },
+      {
+       "code": "5.4",
+       "title": "Overview of Vulnerability Assessment Reports"
+      }
+     ],
+     "code": "5",
+     "id": "D3-M5"
+    },
+    {
+     "name": "System Hacking",
+     "lessons": [
+      4
+     ],
+     "labs": [
+      1,
+      7
+     ],
+     "topics": [
+      {
+       "code": "6.1",
+       "title": "Overview of System Hacking"
+      },
+      {
+       "code": "6.2",
+       "title": "Password Cracking and Vulnerability Exploitation to Gain Access"
+      },
+      {
+       "code": "6.3",
+       "title": "Privilege Escalation Techniques"
+      },
+      {
+       "code": "6.4",
+       "title": "Hiding Malicious Programs and Maintaining Remote Access"
+      },
+      {
+       "code": "6.5",
+       "title": "Hiding the Evidence of Compromise"
+      }
+     ],
+     "code": "6",
+     "id": "D3-M6"
+    },
+    {
+     "name": "Malware Threats",
+     "lessons": [
+      14
+     ],
+     "labs": [
+      2,
+      7
+     ],
+     "topics": [
+      {
+       "code": "7.1",
+       "title": "Overview of Malware and Malware Propagation Techniques"
+      },
+      {
+       "code": "7.2",
+       "title": "Overview of Advanced Persistent Threat (APT) Concepts"
+      },
+      {
+       "code": "7.3",
+       "title": "Trojans, Their Types, and How They Infect Systems"
+      },
+      {
+       "code": "7.4",
+       "title": "Viruses and Worms, Their Types, and How They Infect Files"
+      },
+      {
+       "code": "7.5",
+       "title": "Overview of Fileless Malware"
+      },
+      {
+       "code": "7.6",
+       "title": "Malware Analysis Process"
+      },
+      {
+       "code": "7.7",
+       "title": "Malware Countermeasures"
+      },
+      {
+       "code": "7.8",
+       "title": "Anti-Malware Software"
+      }
+     ],
+     "code": "7",
+     "id": "D3-M7"
+    },
+    {
+     "name": "Sniffing",
+     "lessons": [
+      2,
+      16
+     ],
+     "labs": [
+      3
+     ],
+     "topics": [
+      {
+       "code": "8.1",
+       "title": "Overview of Sniffing Concepts"
+      },
+      {
+       "code": "8.2",
+       "title": "MAC Attacks"
+      },
+      {
+       "code": "8.3",
+       "title": "DHCP Attacks"
+      },
+      {
+       "code": "8.4",
+       "title": "ARP Poisoning"
+      },
+      {
+       "code": "8.5",
+       "title": "MAC Spoofing Attacks"
+      },
+      {
+       "code": "8.6",
+       "title": "DNS Poisoning"
+      },
+      {
+       "code": "8.7",
+       "title": "Sniffing Tools"
+      },
+      {
+       "code": "8.8",
+       "title": "Sniffing Countermeasures"
+      },
+      {
+       "code": "8.9",
+       "title": "Techniques to Detect Sniffing"
+      }
+     ],
+     "code": "8",
+     "id": "D3-M8"
+    },
+    {
+     "name": "Denial-of-Service",
+     "lessons": [
+      16
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "9.1",
+       "title": "Overview of DoS/DDoS"
+      },
+      {
+       "code": "9.2",
+       "title": "DoS/DDoS Attack Techniques"
+      },
+      {
+       "code": "9.3",
+       "title": "Overview of Botnet Network"
+      }
+     ],
+     "code": "9",
+     "id": "D3-M9"
+    },
+    {
+     "name": "Session Hijacking",
+     "lessons": [
+      3
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "11.1",
+       "title": "Overview of Session Hijacking"
+      },
+      {
+       "code": "11.2",
+       "title": "Application-Level Session Hijacking"
+      },
+      {
+       "code": "11.3",
+       "title": "Network-Level Session Hijacking"
+      },
+      {
+       "code": "11.4",
+       "title": "Session Hijacking Tools"
+      },
+      {
+       "code": "11.5",
+       "title": "Session Hijacking Countermeasures"
+      }
+     ],
+     "code": "11",
+     "id": "D3-M11"
+    },
+    {
+     "name": "Evading IDS, Firewalls, and Honeypots",
+     "lessons": [
+      8
+     ],
+     "labs": [
+      4,
+      7
+     ],
+     "topics": [
+      {
+       "code": "12.1",
+       "title": "Overview of IDS, IPS, Firewall, and Honeypot"
+      },
+      {
+       "code": "12.2",
+       "title": "IDS, IPS, Firewall, and Honeypot Solutions"
+      },
+      {
+       "code": "12.3",
+       "title": "Techniques to Bypass IDS"
+      },
+      {
+       "code": "12.4",
+       "title": "Techniques to Bypass Firewalls"
+      },
+      {
+       "code": "12.5",
+       "title": "IDS/Firewall Evading Tools"
+      },
+      {
+       "code": "12.6",
+       "title": "Techniques to Detect Honeypots"
+      },
+      {
+       "code": "12.7",
+       "title": "IDS/Firewall Evasion Countermeasures"
+      }
+     ],
+     "code": "12",
+     "id": "D3-M12"
+    },
+    {
+     "name": "Hacking Web Servers",
+     "lessons": [
+      3
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "13.1",
+       "title": "Overview of Web Server Concepts"
+      },
+      {
+       "code": "13.2",
+       "title": "Web Server Attacks"
+      },
+      {
+       "code": "13.3",
+       "title": "Web Server Attack Methodology"
+      },
+      {
+       "code": "13.4",
+       "title": "Web Server Attack Tools"
+      },
+      {
+       "code": "13.5",
+       "title": "Web Server Attack Countermeasures"
+      },
+      {
+       "code": "13.6",
+       "title": "Overview of Patch Management"
+      },
+      {
+       "code": "13.7",
+       "title": "Web Server Security Tools"
+      }
+     ],
+     "code": "13",
+     "id": "D3-M13"
+    },
+    {
+     "name": "Hacking Web Applications",
+     "lessons": [
+      3
+     ],
+     "labs": [
+      5
+     ],
+     "topics": [
+      {
+       "code": "14.1",
+       "title": "Overview of Web Application Concepts"
+      },
+      {
+       "code": "14.2",
+       "title": "Web Application Threats"
+      },
+      {
+       "code": "14.3",
+       "title": "Web Application Hacking Methodology"
+      },
+      {
+       "code": "14.4",
+       "title": "Web API, Webhooks, and Web Shell"
+      },
+      {
+       "code": "14.5",
+       "title": "Overview of Web Application Security"
+      }
+     ],
+     "code": "14",
+     "id": "D3-M14"
+    },
+    {
+     "name": "SQL Injection",
+     "lessons": [],
+     "labs": [
+      5
+     ],
+     "topics": [
+      {
+       "code": "15.1",
+       "title": "Overview of SQL Injection"
+      },
+      {
+       "code": "15.2",
+       "title": "Types of SQL Injection Attacks"
+      },
+      {
+       "code": "15.3",
+       "title": "SQL Injection Methodology"
+      },
+      {
+       "code": "15.4",
+       "title": "SQL Injection Tools"
+      },
+      {
+       "code": "15.5",
+       "title": "IDS Evasion Techniques"
+      },
+      {
+       "code": "15.6",
+       "title": "SQL Injection Countermeasures"
+      }
+     ],
+     "code": "15",
+     "id": "D3-M15"
+    },
+    {
+     "name": "Cryptography",
+     "lessons": [],
+     "labs": [],
+     "topics": [
+      {
+       "code": "16.1",
+       "title": "Overview of Cryptography"
+      },
+      {
+       "code": "16.2",
+       "title": "Overview of Encryption Algorithms"
+      },
+      {
+       "code": "16.3",
+       "title": "Cryptography Tools"
+      },
+      {
+       "code": "16.4",
+       "title": "Public Key Infrastructure (PKI)"
+      },
+      {
+       "code": "16.5",
+       "title": "Email Encryption"
+      },
+      {
+       "code": "16.6",
+       "title": "Disk Encryption"
+      },
+      {
+       "code": "16.7",
+       "title": "Cryptanalysis"
+      },
+      {
+       "code": "16.8",
+       "title": "Cryptographic Attacks Countermeasures"
+      }
+     ],
+     "code": "16",
+     "id": "D3-M16"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "PortSwigger Web Security Academy",
+     "what": "Free web hacking labs incl. SQL injection",
+     "url": "https://portswigger.net/web-security/all-labs"
+    },
+    {
+     "name": "TryHackMe",
+     "what": "Guided offensive rooms",
+     "url": "https://tryhackme.com/"
+    },
+    {
+     "name": "Hack The Box",
+     "what": "Starting Point machines",
+     "url": "https://www.hackthebox.com/"
+    },
+    {
+     "name": "OWASP Juice Shop",
+     "what": "Intentionally vulnerable web app for the range",
+     "url": "https://owasp.org/www-project-juice-shop/"
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "num": 4,
+   "name": "Defensive Security",
+   "hours": 40,
+   "key": "defensive",
+   "description": "Security operations from the analyst's seat: SOC people, process and technology, IoCs, logging, SIEM detection use cases, alert triage, threat-intelligence-driven detection and computer forensics.",
+   "modules": [
+    {
+     "name": "Security Operations and Management",
+     "lessons": [
+      1,
+      20
+     ],
+     "labs": [
+      0
+     ],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "SOC Fundamentals"
+      },
+      {
+       "code": "1.2",
+       "title": "Components of SOC: People, Processes and Technology"
+      },
+      {
+       "code": "1.3",
+       "title": "Implementation of SOC"
+      }
+     ],
+     "code": "1",
+     "id": "D4-M1"
+    },
+    {
+     "name": "Understanding Cyber Threats, IoCs, and Attack Methodology",
+     "lessons": [
+      11,
+      12
+     ],
+     "labs": [
+      7
+     ],
+     "topics": [
+      {
+       "code": "2.1",
+       "title": "Cyber Threats and Attacks"
+      },
+      {
+       "code": "2.2",
+       "title": "Network-Level Attacks"
+      },
+      {
+       "code": "2.3",
+       "title": "Host-Level Attacks"
+      },
+      {
+       "code": "2.4",
+       "title": "Application-Level Attacks"
+      },
+      {
+       "code": "2.6",
+       "title": "Indicators of Compromise (IoCs)"
+      },
+      {
+       "code": "2.7",
+       "title": "Attacker's Hacking Methodology"
+      }
+     ],
+     "code": "2",
+     "id": "D4-M2"
+    },
+    {
+     "name": "Incidents, Events, and Logging",
+     "lessons": [
+      4,
+      5,
+      7
+     ],
+     "labs": [
+      1,
+      2
+     ],
+     "topics": [
+      {
+       "code": "3.1",
+       "title": "Fundamentals of Incidents, Events, and Logging"
+      },
+      {
+       "code": "3.2",
+       "title": "Local Logging"
+      },
+      {
+       "code": "3.3",
+       "title": "Centralized Logging"
+      }
+     ],
+     "code": "3",
+     "id": "D4-M3"
+    },
+    {
+     "name": "Incident Detection with SIEM",
+     "lessons": [
+      6,
+      8,
+      9
+     ],
+     "labs": [
+      4,
+      5,
+      6
+     ],
+     "topics": [
+      {
+       "code": "4.1",
+       "title": "Basic Concepts of SIEM"
+      },
+      {
+       "code": "4.2",
+       "title": "Different SIEM Solutions"
+      },
+      {
+       "code": "4.3",
+       "title": "SIEM Deployment"
+      },
+      {
+       "code": "4.4",
+       "title": "Use Cases: Application-Level Incident Detection"
+      },
+      {
+       "code": "4.5",
+       "title": "Use Cases: Insider Incident Detection"
+      },
+      {
+       "code": "4.6",
+       "title": "Use Cases: Network-Level Incident Detection"
+      },
+      {
+       "code": "4.7",
+       "title": "Use Cases: Host-Level Incident Detection"
+      },
+      {
+       "code": "4.8",
+       "title": "Use Cases: Compliance"
+      },
+      {
+       "code": "4.9",
+       "title": "Alert Triaging and Analysis"
+      }
+     ],
+     "code": "4",
+     "id": "D4-M4"
+    },
+    {
+     "name": "Enhanced Incident Detection with Threat Intelligence",
+     "lessons": [
+      11
+     ],
+     "labs": [
+      7
+     ],
+     "topics": [
+      {
+       "code": "5.1",
+       "title": "Fundamental Concepts of Threat Intelligence"
+      },
+      {
+       "code": "5.2",
+       "title": "Types of Threat Intelligence"
+      },
+      {
+       "code": "5.3",
+       "title": "Developing a Threat Intelligence Strategy"
+      },
+      {
+       "code": "5.4",
+       "title": "Threat Intelligence Sources"
+      },
+      {
+       "code": "5.5",
+       "title": "Threat Intelligence Platforms (TIP)"
+      },
+      {
+       "code": "5.6",
+       "title": "The Need for a Threat-Intelligence-Driven SOC"
+      }
+     ],
+     "code": "5",
+     "id": "D4-M5"
+    },
+    {
+     "name": "Computer Forensics",
+     "lessons": [
+      10,
+      14,
+      15
+     ],
+     "labs": [
+      9
+     ],
+     "topics": [
+      {
+       "code": "6.1",
+       "title": "Fundamentals of Computer Forensics"
+      },
+      {
+       "code": "6.2",
+       "title": "Digital Evidence"
+      },
+      {
+       "code": "6.3",
+       "title": "Roles and Responsibilities of a Forensic Investigator"
+      },
+      {
+       "code": "6.4",
+       "title": "Forensic Investigation Process and Its Importance"
+      },
+      {
+       "code": "6.5",
+       "title": "Forensic Investigation Phases"
+      },
+      {
+       "code": "6.6",
+       "title": "Digital Evidence Sources"
+      },
+      {
+       "code": "6.7",
+       "title": "Collecting the Evidence"
+      },
+      {
+       "code": "6.8",
+       "title": "Securing the Evidence"
+      },
+      {
+       "code": "6.9",
+       "title": "Overview of Data Acquisition"
+      },
+      {
+       "code": "6.10",
+       "title": "Performing Evidence Analysis"
+      }
+     ],
+     "code": "6",
+     "id": "D4-M6"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "Splunk BOTS v3",
+     "what": "Boss of the SOC dataset",
+     "url": "https://github.com/splunk/botsv3"
+    },
+    {
+     "name": "Blue Team Labs Online",
+     "what": "SOC and forensics investigations",
+     "url": "https://blueteamlabs.online/"
+    },
+    {
+     "name": "SigmaHQ",
+     "what": "Open detection rule repository",
+     "url": "https://github.com/SigmaHQ/sigma"
+    },
+    {
+     "name": "Wazuh",
+     "what": "Open-source SIEM / XDR for the range",
+     "url": "https://wazuh.com/"
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "num": 5,
+   "name": "Threat Intelligence",
+   "hours": 18,
+   "key": "intel",
+   "description": "A method-driven domain covering planning a threat intelligence programme, collecting and analysing data, building reports and disseminating intelligence so organisations can defend against future attacks.",
+   "modules": [
+    {
+     "name": "Introduction to Threat Intelligence",
+     "lessons": [
+      11
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "Understanding Intelligence"
+      },
+      {
+       "code": "1.2",
+       "title": "Understanding Cyber Threat Intelligence"
+      },
+      {
+       "code": "1.3",
+       "title": "Threat Intelligence Lifecycle and Frameworks"
+      }
+     ],
+     "code": "1",
+     "id": "D5-M1"
+    },
+    {
+     "name": "Cyber Threats and Kill Chain Methodology",
+     "lessons": [
+      11,
+      12
+     ],
+     "labs": [
+      7
+     ],
+     "topics": [
+      {
+       "code": "2.1",
+       "title": "Understanding Cyber Threats"
+      },
+      {
+       "code": "2.2",
+       "title": "Understanding Advanced Persistent Threats"
+      },
+      {
+       "code": "2.3",
+       "title": "Understanding Cyber Kill Chain"
+      },
+      {
+       "code": "2.4",
+       "title": "Understanding Indicators of Compromise"
+      }
+     ],
+     "code": "2",
+     "id": "D5-M2"
+    },
+    {
+     "name": "Requirements, Planning, Direction, and Review",
+     "lessons": [
+      11,
+      20
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "3.1",
+       "title": "Organization's Current Threat Landscape"
+      },
+      {
+       "code": "3.2",
+       "title": "Requirements Analysis"
+      },
+      {
+       "code": "3.3",
+       "title": "Planning a Threat Intelligence Program"
+      },
+      {
+       "code": "3.4",
+       "title": "Establishing Management Support"
+      },
+      {
+       "code": "3.5",
+       "title": "Building a Threat Intelligence Team"
+      },
+      {
+       "code": "3.6",
+       "title": "Threat Intelligence Sharing"
+      },
+      {
+       "code": "3.7",
+       "title": "Reviewing the Threat Intelligence Program"
+      }
+     ],
+     "code": "3",
+     "id": "D5-M3"
+    },
+    {
+     "name": "Data Collection and Processing",
+     "lessons": [
+      11
+     ],
+     "labs": [
+      3
+     ],
+     "topics": [
+      {
+       "code": "4.1",
+       "title": "Threat Intelligence Data Collection"
+      },
+      {
+       "code": "4.2",
+       "title": "Threat Intelligence Collection Management"
+      },
+      {
+       "code": "4.3",
+       "title": "Threat Intelligence Feeds and Sources"
+      },
+      {
+       "code": "4.4",
+       "title": "Data Collection and Acquisition"
+      },
+      {
+       "code": "4.5",
+       "title": "Bulk Data Collection"
+      },
+      {
+       "code": "4.6",
+       "title": "Data Processing and Exploitation"
+      }
+     ],
+     "code": "4",
+     "id": "D5-M4"
+    },
+    {
+     "name": "Data Analysis",
+     "lessons": [
+      12
+     ],
+     "labs": [
+      5,
+      9
+     ],
+     "topics": [
+      {
+       "code": "5.1",
+       "title": "Overview of Data Analysis"
+      },
+      {
+       "code": "5.2",
+       "title": "Data Analysis Techniques"
+      },
+      {
+       "code": "5.3",
+       "title": "Overview of Threat Analysis"
+      },
+      {
+       "code": "5.4",
+       "title": "The Threat Analysis Process"
+      },
+      {
+       "code": "5.5",
+       "title": "Fine-Tuning Threat Analysis"
+      },
+      {
+       "code": "5.6",
+       "title": "Threat Intelligence Evaluation"
+      },
+      {
+       "code": "5.7",
+       "title": "Creating Runbooks and Knowledge Base"
+      },
+      {
+       "code": "5.8",
+       "title": "Threat Intelligence Tools"
+      }
+     ],
+     "code": "5",
+     "id": "D5-M5"
+    },
+    {
+     "name": "Intelligence Reporting and Dissemination",
+     "lessons": [
+      11,
+      21
+     ],
+     "labs": [
+      10
+     ],
+     "topics": [
+      {
+       "code": "6.1",
+       "title": "Threat Intelligence Reports"
+      },
+      {
+       "code": "6.2",
+       "title": "Introduction to Dissemination"
+      },
+      {
+       "code": "6.3",
+       "title": "Participating in Sharing Relationships"
+      },
+      {
+       "code": "6.4",
+       "title": "Sharing Threat Intelligence"
+      },
+      {
+       "code": "6.5",
+       "title": "Delivery Mechanisms"
+      },
+      {
+       "code": "6.6",
+       "title": "Threat Intelligence Sharing Platforms"
+      },
+      {
+       "code": "6.7",
+       "title": "Intelligence Sharing Acts and Regulations"
+      },
+      {
+       "code": "6.8",
+       "title": "Threat Intelligence Integration"
+      }
+     ],
+     "code": "6",
+     "id": "D5-M6"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "MITRE ATT&CK",
+     "what": "Adversary tactics and techniques",
+     "url": "https://attack.mitre.org/"
+    },
+    {
+     "name": "ATT&CK Navigator",
+     "what": "Coverage and heat-map layers",
+     "url": "https://mitre-attack.github.io/attack-navigator/"
+    },
+    {
+     "name": "MISP",
+     "what": "Threat-intel sharing platform",
+     "url": "https://www.misp-project.org/"
+    },
+    {
+     "name": "CISA KEV catalog",
+     "what": "Known exploited vulnerabilities",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "id": "D6",
+   "num": 6,
+   "name": "IoT and OT Security",
+   "hours": 16,
+   "key": "ot",
+   "description": "IoT and operational-technology environments: devices, protocols and communication models, attacks and hacking methodology, tools and countermeasures. OT/ICS practice uses simulation only.",
+   "modules": [
+    {
+     "name": "IoT and OT Security",
+     "lessons": [
+      16
+     ],
+     "labs": [
+      3
+     ],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "IoT Devices, Application Areas, and Communication Models"
+      },
+      {
+       "code": "1.2",
+       "title": "Security in IoT-enabled Environments"
+      },
+      {
+       "code": "1.3",
+       "title": "OT Concepts, Devices, and Protocols"
+      },
+      {
+       "code": "1.4",
+       "title": "Security in OT-enabled Environments"
+      },
+      {
+       "code": "1.5",
+       "title": "IoT Attacks"
+      },
+      {
+       "code": "1.6",
+       "title": "IoT Hacking Methodology"
+      },
+      {
+       "code": "1.7",
+       "title": "IoT Hacking Tools"
+      },
+      {
+       "code": "1.8",
+       "title": "IoT Countermeasures"
+      },
+      {
+       "code": "1.9",
+       "title": "OT Attacks"
+      },
+      {
+       "code": "1.10",
+       "title": "OT Hacking Methodology"
+      },
+      {
+       "code": "1.11",
+       "title": "OT Hacking Tools"
+      }
+     ],
+     "code": "1",
+     "id": "D6-M1"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "GRFICSv3",
+     "what": "Simulated industrial control system range",
+     "url": "https://github.com/Fortiphyd/GRFICSv3"
+    },
+    {
+     "name": "ATT&CK for ICS",
+     "what": "OT adversary techniques",
+     "url": "https://attack.mitre.org/matrices/ics/"
+    },
+    {
+     "name": "CISA ICS advisories",
+     "what": "Current OT vulnerability advisories",
+     "url": "https://www.cisa.gov/news-events/cybersecurity-advisories"
+    }
+   ]
+  },
+  {
+   "id": "D7",
+   "num": 7,
+   "name": "AI Risk Management",
+   "hours": 10,
+   "key": "ai",
+   "description": "Foundations of AI and machine learning, then identifying, assessing and treating AI risks using the NIST AI Risk Management Framework and the EU AI Act.",
+   "modules": [
+    {
+     "name": "AI Risk Management",
+     "lessons": [
+      19
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "Foundations of AI, Data Analysis and Machine Learning"
+      },
+      {
+       "code": "1.2",
+       "title": "Computer Vision, Robotics, AI Strategy, Governance, and Risk Management"
+      },
+      {
+       "code": "1.3",
+       "title": "AI risk management fundamentals: concepts, approaches and techniques"
+      },
+      {
+       "code": "1.4",
+       "title": "Identify, analyse, evaluate and treat AI risks (bias, security, transparency, ethics)"
+      },
+      {
+       "code": "1.5",
+       "title": "Risk mitigation strategies and incident response for AI threats"
+      },
+      {
+       "code": "1.6",
+       "title": "Applying the NIST AI RMF and the EU AI Act for governance and compliance"
+      }
+     ],
+     "code": "1",
+     "id": "D7-M1"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "NIST AI RMF",
+     "what": "AI Risk Management Framework",
+     "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+     "name": "MITRE ATLAS",
+     "what": "Adversarial threats to AI systems",
+     "url": "https://atlas.mitre.org/"
+    },
+    {
+     "name": "OWASP GenAI Top 10",
+     "what": "LLM application risks",
+     "url": "https://genai.owasp.org/"
+    },
+    {
+     "name": "EU AI Act explorer",
+     "what": "Text and risk classes of the Act",
+     "url": "https://artificialintelligenceact.eu/"
+    }
+   ]
+  },
+  {
+   "id": "D8",
+   "num": 8,
+   "name": "Governance, Risk and Compliance (GRC)",
+   "hours": 24,
+   "key": "grc",
+   "description": "Plan, implement, monitor and continually improve an Information Security Management System (ISMS) based on ISO/IEC 27001, and prepare for the certification audit.",
+   "modules": [
+    {
+     "name": "Introduction to ISO/IEC 27001",
+     "lessons": [
+      1
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "1.1",
+       "title": "Fundamental concepts and principles of information security"
+      },
+      {
+       "code": "1.2",
+       "title": "Understanding the organization and its context"
+      },
+      {
+       "code": "1.3",
+       "title": "ISMS scope"
+      }
+     ],
+     "code": "1",
+     "id": "D8-M1"
+    },
+    {
+     "name": "Implementation Plan of an ISMS",
+     "lessons": [
+      18
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "2.1",
+       "title": "Leadership and project approval"
+      },
+      {
+       "code": "2.2",
+       "title": "Organizational structure"
+      },
+      {
+       "code": "2.3",
+       "title": "Analysis of the existing system"
+      },
+      {
+       "code": "2.4",
+       "title": "Information security policy"
+      },
+      {
+       "code": "2.5",
+       "title": "Risk management"
+      },
+      {
+       "code": "2.6",
+       "title": "Statement of Applicability"
+      }
+     ],
+     "code": "2",
+     "id": "D8-M2"
+    },
+    {
+     "name": "Implementation of an ISMS",
+     "lessons": [
+      19,
+      20
+     ],
+     "labs": [],
+     "topics": [
+      {
+       "code": "3.1",
+       "title": "Selection and design of controls"
+      },
+      {
+       "code": "3.2",
+       "title": "Implementation of controls"
+      },
+      {
+       "code": "3.3",
+       "title": "Management of documented information"
+      },
+      {
+       "code": "3.4",
+       "title": "Trends and technologies"
+      },
+      {
+       "code": "3.5",
+       "title": "Communication"
+      },
+      {
+       "code": "3.6",
+       "title": "Competence and awareness"
+      },
+      {
+       "code": "3.7",
+       "title": "Management of security operations"
+      }
+     ],
+     "code": "3",
+     "id": "D8-M3"
+    },
+    {
+     "name": "ISMS Monitoring, Continual Improvement and Certification Audit Prep",
+     "lessons": [
+      20,
+      21
+     ],
+     "labs": [
+      10
+     ],
+     "topics": [
+      {
+       "code": "4.1",
+       "title": "Monitoring, measurement, analysis, and evaluation"
+      },
+      {
+       "code": "4.2",
+       "title": "Internal audit"
+      },
+      {
+       "code": "4.3",
+       "title": "Management review"
+      },
+      {
+       "code": "4.4",
+       "title": "Treatment of nonconformities"
+      },
+      {
+       "code": "4.5",
+       "title": "Continual improvement"
+      },
+      {
+       "code": "4.6",
+       "title": "Preparation for the certification audit"
+      }
+     ],
+     "code": "4",
+     "id": "D8-M4"
+    }
+   ],
+   "platforms": [
+    {
+     "name": "ISO/IEC 27001",
+     "what": "The ISMS standard",
+     "url": "https://www.iso.org/standard/27001"
+    },
+    {
+     "name": "NIST CSF 2.0",
+     "what": "Cybersecurity Framework",
+     "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+     "name": "CIS Controls",
+     "what": "Prioritised safeguards",
+     "url": "https://www.cisecurity.org/controls"
+    }
+   ]
+  }
+ ],
+ "range": [
+  [
+   "Core",
+   "OPNsense firewall / router"
   ],
-  "weeks": [
-    [
-      "Week 1",
-      "Orientation, CERT operations, cybersecurity and operating-system foundations",
-      "Modules 0–2"
-    ],
-    [
-      "Week 2",
-      "Linux, Windows, Active Directory, cryptography, networking and cloud security",
-      "Modules 2–5"
-    ],
-    [
-      "Week 3",
-      "Complete network/cloud work and begin offensive security; build and validate the range",
-      "Modules 4–6"
-    ],
-    [
-      "Week 4",
-      "Offensive security, penetration testing and the start of defensive SOC operations",
-      "Modules 6–7"
-    ],
-    [
-      "Week 5",
-      "SIEM, detection engineering, forensics, incident handling and threat intelligence",
-      "Modules 7–9"
-    ],
-    [
-      "Week 6",
-      "OT/ICS, AI risk, GRC, capstone and final reporting",
-      "Modules 9–12 + Capstone"
-    ]
+  [
+   "Attack",
+   "Kali Linux"
   ],
-  "range": [
-    [
-      "Core",
-      "OPNsense firewall/router"
-    ],
-    [
-      "Attack",
-      "Kali Linux"
-    ],
-    [
-      "Corporate",
-      "Windows Server / Active Directory, Windows 11 client, Ubuntu Server, GOAD-Light"
-    ],
-    [
-      "DMZ",
-      "Metasploitable 2, DVWA, OWASP Juice Shop"
-    ],
-    [
-      "SOC",
-      "Splunk, Wazuh or Security Onion, TheHive, Cortex, MISP, FLARE-VM / REMnux"
-    ],
-    [
-      "OT",
-      "GRFICSv3 simulated industrial environment"
-    ],
-    [
-      "Cloud",
-      "Azure training subscription / sandbox"
-    ]
+  [
+   "Corporate",
+   "Windows Server / Active Directory, Windows 11 client, Ubuntu Server"
   ],
-  "resources": [
-    [
-      "TryHackMe",
-      "Free rooms and selected learning paths"
-    ],
-    [
-      "Hack The Box",
-      "Starting Point Tier 0 and selected Academy modules"
-    ],
-    [
-      "PortSwigger Web Security Academy",
-      "Web security labs"
-    ],
-    [
-      "OverTheWire",
-      "Bandit and Natas"
-    ],
-    [
-      "CyberDefenders / Blue Team Labs Online",
-      "Blue-team investigations"
-    ],
-    [
-      "Splunk Boss of the SOC",
-      "BOTS datasets"
-    ],
-    [
-      "Cisco Packet Tracer",
-      "Network design and configuration"
-    ],
-    [
-      "Microsoft Learn",
-      "Azure and Microsoft security learning"
-    ],
-    [
-      "MISP, TheHive, Wazuh, Security Onion",
-      "Open-source SOC and CERT tools"
-    ],
-    [
-      "GRFICSv3",
-      "Simulated OT/ICS environment"
-    ]
+  [
+   "DMZ",
+   "Metasploitable 2, DVWA, OWASP Juice Shop"
+  ],
+  [
+   "SOC",
+   "Splunk, Wazuh or Security Onion, TheHive, Cortex, MISP"
+  ],
+  [
+   "OT",
+   "GRFICSv3 simulated industrial environment"
+  ],
+  [
+   "Cloud",
+   "Azure / AWS training sandbox"
   ]
+ ],
+ "assessment": [
+  [
+   "Lab reports",
+   25,
+   "One-page report per challenge lab, marked with a rubric."
+  ],
+  [
+   "Practical tests",
+   30,
+   "Hands-on test at the end of each domain using a CTF or incident scenario."
+  ],
+  [
+   "Capstone exercise",
+   35,
+   "Team sectoral CERT cyber-crisis exercise."
+  ],
+  [
+   "Knowledge quizzes",
+   10,
+   "Short checks at the start of each domain."
+  ]
+ ],
+ "totals": {
+  "hours": 200,
+  "domains": 8,
+  "modules": 59,
+  "topics": 413
+ }
 }
